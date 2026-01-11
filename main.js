@@ -1,1 +1,3 @@
-alert("welcome");
+function foot(){
+    const x=2;
+}
